@@ -63,4 +63,11 @@ Config path ที่ต้องการแล้วกดปุ่ม **Save 
 ![dashboard](https://raw.githubusercontent.com/dinodorinna/Assignment-1/main/image_jenkins/Jenkins_Dashboard.png)
  <br>
 
+**Step 11 :** 
+
+กดเลือก Manage Jenkins >> Manage Plugins จากนั้นค้นหา **Robot Framework plugin** แล้วกดติดตั้ง 
+
+![robot plugin](https://raw.githubusercontent.com/dinodorinna/Assignment-1/main/image_jenkins/robotframework.png)
+<br>
+
 ###### ***End***
